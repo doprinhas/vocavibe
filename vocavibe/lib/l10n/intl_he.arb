@@ -1,0 +1,53 @@
+{
+  "@@locale": "he",
+  "appTitle": "ווקאביב",
+  "appSubtitle": "עוזר צ'אט קולי",
+  
+  "loginTitle": "התחברות",
+  "loginEmail": "אימייל",
+  "loginPhone": "מספר טלפון",
+  "loginOtpCode": "קוד OTP",
+  "loginSubmit": "התחבר",
+  "loginMockNotice": "זוהי התחברות מדומה לבדיקה. כל פרטי התחברות יעבדו.",
+  "loginEmailHint": "הזן את האימייל שלך",
+  "loginPhoneHint": "הזן את מספר הטלפון שלך",
+  "loginOtpHint": "הזן קוד OTP",
+  
+  "conversationTitle": "שיחה",
+  "conversationSubtitle": "זהו מקום שמור לתכונת השיחה",
+  "conversationStartRecording": "התחל הקלטה (בקרוב)",
+  "conversationLogout": "התנתק",
+  "conversationCurrentConversation": "שיחה נוכחית",
+  "conversationRecentExchanges": "חילופי דברים אחרונים",
+  "conversationNoConversation": "לא נטענה שיחה",
+  
+  "settingsTitle": "הגדרות",
+  "settingsLanguage": "שפה",
+  "settingsLatencyPreference": "העדפת זמן תגובה",
+  "settingsNotifications": "התראות",
+  "settingsNotificationsSubtitle": "אפשר התראות דחיפה",
+  "settingsTheme": "ערכת נושא",
+  "settingsAppInformation": "מידע על האפליקציה",
+  "settingsVersion": "גרסה",
+  "settingsStage": "שלב",
+  "settingsBackend": "שרת",
+  
+  "commonLoading": "טוען...",
+  "commonError": "שגיאה",
+  "commonSuccess": "הצלחה",
+  "commonCancel": "ביטול",
+  "commonSave": "שמור",
+  "commonDelete": "מחק",
+  "commonEdit": "ערוך",
+  "commonClose": "סגור",
+  
+  "validationRequired": "{fieldName} נדרש",
+  "validationEmail": "אנא הזן אימייל תקין",
+  "validationPhone": "אנא הזן מספר טלפון תקין",
+  "validationOtp": "קוד OTP חייב להיות לפחות 4 ספרות",
+  
+  "stage1MockLogin": "שלב 1: התחברות מדומה (ללא שרת)",
+  "stage1MockUI": "שלב 1: ממשק מדומה (ללא שרת)",
+  "stage1NotImplemented": "לא מיושם עדיין"
+}
+

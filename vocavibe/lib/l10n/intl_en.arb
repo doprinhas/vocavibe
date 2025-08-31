@@ -1,0 +1,53 @@
+{
+  "@@locale": "en",
+  "appTitle": "Vocavibe",
+  "appSubtitle": "Voice Chat Assistant",
+  
+  "loginTitle": "Login",
+  "loginEmail": "Email",
+  "loginPhone": "Phone Number",
+  "loginOtpCode": "OTP Code",
+  "loginSubmit": "Login",
+  "loginMockNotice": "This is a mock login for testing. Any credentials will work.",
+  "loginEmailHint": "Enter your email",
+  "loginPhoneHint": "Enter your phone number",
+  "loginOtpHint": "Enter OTP code",
+  
+  "conversationTitle": "Conversation",
+  "conversationSubtitle": "This is a placeholder for the conversation feature",
+  "conversationStartRecording": "Start Recording (Coming Soon)",
+  "conversationLogout": "Logout",
+  "conversationCurrentConversation": "Current Conversation",
+  "conversationRecentExchanges": "Recent Exchanges",
+  "conversationNoConversation": "No conversation loaded",
+  
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsLatencyPreference": "Latency Preference",
+  "settingsNotifications": "Notifications",
+  "settingsNotificationsSubtitle": "Enable push notifications",
+  "settingsTheme": "Theme",
+  "settingsAppInformation": "App Information",
+  "settingsVersion": "Version",
+  "settingsStage": "Stage",
+  "settingsBackend": "Backend",
+  
+  "commonLoading": "Loading...",
+  "commonError": "Error",
+  "commonSuccess": "Success",
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonClose": "Close",
+  
+  "validationRequired": "{fieldName} is required",
+  "validationEmail": "Please enter a valid email",
+  "validationPhone": "Please enter a valid phone number",
+  "validationOtp": "OTP code must be at least 4 digits",
+  
+  "stage1MockLogin": "Stage 1: Mock Login (No Backend)",
+  "stage1MockUI": "Stage 1: Mock UI (No Backend)",
+  "stage1NotImplemented": "Not implemented yet"
+}
+
